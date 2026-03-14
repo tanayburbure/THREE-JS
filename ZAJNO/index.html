@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <style>
+    img{
+      opacity: 0;
+    }
+  </style>
+  <body class="overflow-x-hidden">
+    <div class="main w-full">
+      <div class="landing relative">
+        <div
+          class="nav absolute top-0 left-0 w-full flex justify-between py-4 px-10"
+        >
+          <a href="#">zajno.co</a>
+          <a href="#">Digital studio</a>
+          <div class="flex flex-col ml-8">
+            <a href="#">work</a>
+            <a href="#">studio</a>
+            <a href="#">Contact</a>
+          </div>
+          <div class="flex flex-col">
+            <a href="#">Instagram</a>
+            <a href="#">Twitter</a>
+          </div>
+          <a href="#">Los angeles,ca</a>
+        </div>
+        <div class="branding">
+          <img src="./logo.png" alt="" />
+        </div>
+      </div>
+      <div class="video relative w-full h-[85vh]">
+        <button
+          class="absolute top-1/2 left-1/2 -trasnslate-x-1/2 -trasnslate-y-1/2 px-5 py-4 rounded-full bg-white"
+        >
+          Watch Showreel
+        </button>
+        <img
+          class="object-cover w-full h-full object-top"
+          src="./video.avif"
+          alt=""
+        />
+      </div>
+      <canvas class="fixed top-0 left-0 z-[-1]" id="canvas"></canvas>
+    </div>
+    <script type="module" src="main.js"></script>
+  </body>
+</html>
